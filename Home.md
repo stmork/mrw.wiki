@@ -1,7 +1,7 @@
 ## Projektübersicht
   * [Modellbau-Tagebuch](http://eisenbahnsteuerung.org/blog/)
   * [SourceForge-Projektseite](https://sourceforge.net/projects/mrw/)
-  * [Subversion-Repository](https://svn.code.sf.net/p/mrw/code/)
+  * [git Repository](..)
   * [Update-Site](http://eisenbahnsteuerung.org/updates)
   * [API-Doc](http://eisenbahnsteuerung.org/api/)
 
