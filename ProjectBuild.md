@@ -159,7 +159,7 @@ Nach erfolgreich importiertem Workspace müssen zuerst die Java-Klassen aus dem 
 
 Durch Starten der Ant-Targets _package_ im selben Projekt und im Projekt _Steuerung_ werden die Java-Klassen gepackt und in das Projekt _Stellwerk_ kopiert. Durch Öffnen der `plugin.xml` im Projekt _Stellwerk_ kann die Applikation gestartet werden. Das Stellwerk zeigt noch nicht das Gleisbild an. Das muss durch Umkonfigurieren im _Run As Dialog_ geschehen. Dort muss das _Working directory_ auf den Wert _$(workbench_loc)_ gesetzt werden. Die Gleisbildkoordinaten werden in einem Verzeichnis des MRW-Hauptverzeichnis gesucht, das wie der Modellname benannt ist. 
 
-![source:/trunk/Bilder/Trac/ProjectBuild/EclipseRunAsDialog.jpg](http://svn.code.sf.net/p/mrw/code/trunk/Bilder/Trac/ProjectBuild/EclipseRunAsDialog.jpg?format=raw)
+![source:/trunk/Bilder/Trac/ProjectBuild/EclipseRunAsDialog.jpg](https://github.com/stmork/mrw/blob/master/Bilder/Trac/ProjectBuild/EclipseRunAsDialog.jpg?format=raw)
 
 Dieser Vorgang muss im Stand-Alone-Build nicht durchgeführt werden, da dort während des Builds die Gleisbildkoordinaten in die Laufzeitumgebung mit kopiert werden. 
 
