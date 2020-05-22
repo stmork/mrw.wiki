@@ -50,7 +50,7 @@ Der Gleisplan ist als Modell über MDSD modelliert. Daraus lassen sich mehrere K
 
 Der Rest muss konventionell ausprogrammiert werden. Insbesondere die Steuerungs-Software, die für jede Form von Modellbahnen wiederverwendet werden kann. 
 
-Das Metamodell zur Eisenbahn sieht folgendermaßen aus: ![Metamodell](http://svn.code.sf.net/p/mrw/code/trunk/Modelleditor/model/Modelrailway.jpg?format=raw)
+Das Metamodell zur Eisenbahn sieht folgendermaßen aus: ![Metamodell](https://github.com/stmork/mrw/blob/master/Modelleditor/model/Modelrailway.jpg?format=raw)
 
 ## Ausblicke
 
