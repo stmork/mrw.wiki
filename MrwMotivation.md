@@ -14,5 +14,5 @@ Als wesentliche Punkte wurden daher identifiziert:
 Es sollte kein Konkurrenzprodukt zum de Facto Standard DCC entwickelt werden. Es sollte aber auch keine Kompatibilität zum teilweise unvollständigen DCC-Standard gebildet werden. Es sollte eine Lösung entstehen, die vorbehaltlos alle [Anforderungen](AnForderungen) in die Realität umsetzt. 
 
 Dieses Bild ist ein Beispiel für eine "strukturierte" und historisch gewachsene Verkabelung und sollte in diesem Projekt unbedingt vermieden werden:  
-![Strukturierte Verkabelung](http://svn.code.sf.net/p/mrw/code/trunk/Bilder/Trac/MrwMotivation/StrukturierteVerkabelung.jpg)  
+![Strukturierte Verkabelung](https://github.com/stmork/mrw/blob/master/Bilder/Trac/MrwMotivation/StrukturierteVerkabelung.jpg)  
 
