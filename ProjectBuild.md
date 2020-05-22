@@ -16,7 +16,7 @@ Unter Windows müssen folgende Pakete installiert sein:
 
 Die Installation und Konfiguration von Eclipse wird weiter unten beschrieben. Zuerst empfiehlt es sich, das Projekt an beliebiger Stelle auszuchecken: 
     
-    svn co http://svn.code.sf.net/p/mrw/code/trunk mrw
+    git clone https://github.com/stmork/mrw.git
     
 
 ## ATmega
@@ -63,16 +63,13 @@ Nachdem die Bootloader geflasht sind, aber noch keine Firmware enthalten ist, is
     make clean depend
     make -j
     
-
 Um die Firmware auf den CAN-Knoten zu übertragen, muss eine Verbindung über CAN-Bus hergestellt sein. Eine bestehende Verbindung kann mit folgendem Kommando überprüft werden: 
     
     ./ping <serial_device>
     
-
 Das _serial_device_ ist z.B. unter Linux _/dev/ttyS0_ oder _/dev/ttyUSB0_, falls z.B. ein FT232-USB-auf-serial-Adapter eingesetzt wird. Kommen Meldungen zurück, funktioniert die Verbindung. Soll eine neue Firmware geflasht werden, muss folgendes aufgerufen werden: 
-    
+
     ./canproc <serial_device> ../mc/firmware.hex
-    
 
 Infolgedessen laufen sehr viele hexadezimale Zahlen über den Bildschirm. 
 
@@ -103,7 +100,7 @@ Nach der Installation von Plugins muss Eclipse neu gestartet werden.
 Danach sollten im Homeverzeichnis zwei Properties-Dateien angelegt werden: _$HOME/.xtext.properties_ für die Build-Umgebung und _$HOME/.comm.properties_ für die Kommunikation mit dem CAN-Gateway. 
 
 Beispiel für _$HOME/.xtext.properties_: 
-    
+
     eclipse.home=/opt/oaw4/eclipse
     eclipse.home.plugins=${eclipse.home}/plugins
     
@@ -111,7 +108,6 @@ Beispiel für _$HOME/.xtext.properties_:
     
     mrw.home=/opt/mrw/
     mrw.deploy=${mrw.home}/eclipse
-    
 
 Folgende Properties müssen korrekt konfiguriert sein: 
 
@@ -125,26 +121,23 @@ _${mrw.home}_|Das Basisverzeichnis in dem das RCP-Runtime-Binary-Paket ausgepack
 
 Der Build mit Ant setzt eine funktionstüchtige Installation von Eclipse voraus. Eclipse muss für den Build mit Ant nicht gestartet sein. 
 
-Zuerst muss die Steuerungs-Software kompiliert werden: 
-    
+Zuerst muss die Steuerungs-Software kompiliert werden:
+
     cd Steuerung
     ant clean package
     cd ..
-    
 
 Danach muss die Datenstruktur speziell für die Anlage generiert und kompiliert werden. Als Beispiel wird _[AnlageZwei]_ herangezogen. 
-    
+
     cd AnlageZwei
     ant clean generate package
     cd ..
-    
 
-Zum Schluss wird die Stellwerks-Software kompiliert und deployed: 
-    
+Zum Schluss wird die Stellwerks-Software kompiliert und deployed:
+
     cd Stellwerk
     ant clean deploy
     cd ..
-    
 
 Danach ist im Verzeichnis _${mrw.deploy}_ das Stellwerk deployed und betriebsfertig. 
 
@@ -165,10 +158,9 @@ Dieser Vorgang muss im Stand-Alone-Build nicht durchgeführt werden, da dort wä
 
 ### RS232-Kommunikation unter Java
 
-Um über RS232 unter Java kommunizieren zu können muss das Paket _rxtx_ installiert sein. Unter Ubuntu kann das erfolgen, indem man das Paket folgendermaßen installiert: 
-    
+Um über RS232 unter Java kommunizieren zu können muss das Paket _rxtx_ installiert sein. Unter Ubuntu kann das erfolgen, indem man das Paket folgendermaßen installiert:
+
     apt-get install librxtx-java
-    
 
 Unter Windows müssen zwei DLLs in das _system32_ der Windows-Installation kopiert werden. Diese DLLs liegen im Verzeichnis _rxtx_ im Projekt _Steuerung_. Für andere Platformen gibt es Installationshinweise auf der [Homepage des RXTX-Projektes](http://www.rxtx.org). Die Java-seitigen Jar-Dateien sind in den entsprechenden Projekten untergebracht und müssen nicht extra konfiguriert oder installiert werden. Für die Kommunikation über RS232 mit dem CAN-Gateway muss noch der serielle Port konfiguriert werden. Zu diesem Zweck muss in der genannten Properties-Datei das Property _${mrw.port}_ auf den seriellen Port zeigen. Das Property _mrw.railway_ enthält den Klassennamen der zu steuernden Anlage. Diese Klasse muss eine Ableitung der Klasse _de.morknet.mrw.Modell_ sein. 
 
