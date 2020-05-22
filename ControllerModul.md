@@ -12,7 +12,7 @@ Die CAN-Knoten sind über CAN-Bus miteinander verbunden. Der CAN-Bus wird mit 12
 
 Die Pin-Belegung erkennt man an folgender Grafik: 
 
-![Anschlüsse CAN-Controller](http://svn.code.sf.net/p/mrw/code/trunk/Bilder/Trac/ControllerModul/AnschluesseMC.jpg)
+![Anschlüsse CAN-Controller](https://github.com/stmork/mrw/blob/master/Bilder/Trac/ControllerModul/AnschluesseMC.jpg)
 
 Pinbelegung 16-pol. paralleler Anschluss 
     
