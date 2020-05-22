@@ -6,7 +6,7 @@ Zur Auswahl stehen folgende Profile:
 
 Lampentyp|Profilnummer|Wiederholend|Beleuchtungskurve
 ---------|------------|------------|-----------------
-Neonröhre 1|0|nein|![source:trunk/Bilder/Trac/LichtProfile/Neon00.gif](https://github.com/stmork/mrw/master/Bilder/Trac/LichtProfile/Neon00.gif?format=raw)
+Neonröhre 1|0|nein|![source:trunk/Bilder/Trac/LichtProfile/Neon00.gif](https://github.com/stmork/mrw/blob/master/Bilder/Trac/LichtProfile/Neon00.gif?format=raw)
 Neonröhre 2|1|nein|![source:trunk/Bilder/Trac/LichtProfile/Neon01.gif](http://svn.code.sf.net/p/mrw/code/trunk/Bilder/Trac/LichtProfile/Neon01.gif?format=raw)
 Neonröhre 3|2|nein|![source:trunk/Bilder/Trac/LichtProfile/Neon02.gif](http://svn.code.sf.net/p/mrw/code/trunk/Bilder/Trac/LichtProfile/Neon02.gif?format=raw)
 Neonröhre 4|3|nein|![source:trunk/Bilder/Trac/LichtProfile/Neon03.gif](http://svn.code.sf.net/p/mrw/code/trunk/Bilder/Trac/LichtProfile/Neon03.gif?format=raw)
