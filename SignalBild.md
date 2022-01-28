@@ -45,7 +45,7 @@ Einfahrsignale stehen vor der Einfahrt in einen Bahnhof.
 Halt|Fahrt frei|Langsamfahrt 
 ----|----|----
 Hp 0|Hp 1|Hp 2 
-![Hp 0]https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/HP0.GIF?format=raw)|![Hp 1](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/HP1.GIF?format=raw)|![Hp 2](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/HP2.GIF?format=raw)
+![Hp 0](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/HP0.GIF?format=raw)|![Hp 1](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/HP1.GIF?format=raw)|![Hp 2](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/HP2.GIF?format=raw)
 ![HP0](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/Hp0_Form.gif?format=raw)|![Hp 1](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/Hp1_Form.gif?format=raw)|![Hp 2](https://github.com/stmork/mrw/blob/master/Bilder/Trac/SignalBild/Hp2_Form.gif?format=raw)
 
 ## Gleissperrsignal
