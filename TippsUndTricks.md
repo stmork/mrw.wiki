@@ -68,6 +68,20 @@ Der CAN-Bus wurde aus einem verdrillten Klingeldraht mit den Farben rot/weiß ge
 
 ![source:/trunk/Bilder/Trac/TippsUndTricks/dscn5514.jpg](https://github.com/stmork/mrw/blob/master/Bilder/Trac/TippsUndTricks/dscn5514.jpg?format=raw)
 
+Allgemein ist für den CAN-Bus ein 9-poliger Sub-D definiert. Hier ergibt sich folgende Pinbelegung und Farbcodierung:
+
+|Pin|Farbe|Bedeutung|
+|---|-----|---------|
+|1|rot|5V|
+|2|gelb (weiß bei der Modelleisenbahn)|CAN-L|
+|3|schwarz|CAN-Masse|
+|5| |CAN-Schirmung|
+|7|grün (rot bei der Modelleisenbahn)|CAN-H|
+|9|blau|12V oder externe Spannung 24V|
+
+**Achtung:** Gerade bei der Versorgungsspannung gibt es widersprüchliche Quellen. In der Regel müssen nur CAN-L und CAN-H mit externen Systemen verbunden werden. Selbst CAN-GND muss nicht verbunden werden.
+
+Quelle: https://www.peak-system.com/fileadmin/images/products/accessories/Wiring_T-Adapter.jpg
 ### Absicherung
 
 Ein wichtiger, wenn auch derzeit ungelöster Punkt (s. Tickets #17 und #18) ist die Ansicherung gegen Kurzschlüsse. Das 12V-Netzteil liefert 10A. Damit bekommt man bei einem Kurzschluss auch dickere Leiterbahnen durchgebrannt. Eine flinke Schmelzsicherung von 500mA für jeden CAN-Knoten sollte hier Abhilfe schaffen. 
