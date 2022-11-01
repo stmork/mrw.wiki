@@ -1,6 +1,6 @@
 # Funktionsweise
 
-Die Objekt-ID ist immer 11-bittig und adressiert den CAN-Knoten, die sog. Knoten-ID. Wird ein Gerät am CAN-Knoten (z.B. eine Weiche) addressiert, muss ein Extended Frame verwendet werden. Die zusätzlichen 18 Bit spezifizieren die Gerätenummer. Die Knoten-ID muss konfiguriert sein und wird mit einem Magic Byte gesichert im EEPROM abgelegt. Es gibt die Broadcast-ID 2047. Diese adressiert alle CAN-Knoten. Das CAN/RS232-Gateway hat die ID 0. Das Gateway schiebt CAN-Frames vom PC über RS232 an den CAN-Bus. Dies passiert wechselseitig. Da die Busse mit unterschiedlicher Geschwindigkeit laufen, sind jeweils in zwei Richtungen Ringbuffer eingerichtet. Es ist nicht mit einer CAN-Frame-Flutung (z.B. durch Download) zu rechnen, sodass diese Variante ausreichen wird. <img src="https://vg09.met.vgwort.de/na/6b6bdc4ffeb04711a46107e311bd7105" loading="eager" width="1" height="1" alt="">
+Die Objekt-ID ist immer 11-bittig und adressiert den CAN-Knoten, die sog. Knoten-ID. Wird ein Gerät am CAN-Knoten (z.B. eine Weiche) addressiert, muss ein Extended Frame verwendet werden. Die zusätzlichen 18 Bit spezifizieren die Gerätenummer, von der derzeit nur 16 Bit genutzt werden. Die Knoten-ID muss konfiguriert sein und wird mit einem Magic Byte gesichert im EEPROM abgelegt. Es gibt die Broadcast-ID 2047, 0x7ff. Diese adressiert alle CAN-Knoten. Das CAN/RS232-Gateway hat die ID 0, 0x000. Das Gateway schiebt CAN-Frames vom PC über RS232 an den CAN-Bus. Dies passiert wechselseitig. Da die Busse mit unterschiedlicher Geschwindigkeit laufen, sind jeweils in zwei Richtungen Ringbuffer eingerichtet. Es ist nicht mit einer CAN-Frame-Flutung (z.B. durch Download) zu rechnen, sodass diese Variante ausreichen wird. <img src="https://vg09.met.vgwort.de/na/6b6bdc4ffeb04711a46107e311bd7105" loading="eager" width="1" height="1" alt="">
 
 # Kommandos
 
@@ -84,11 +84,11 @@ SENSOR|0x4e|nein|Sensortyp Sensorwert|Sendet Sensordaten.
 
 # Mögliche Antworten / Signale von den Controllern
 
-Die Antworten werden immer als Extended Data Frame versendet. Die Standard ID ist immer 0x7ff. Die Extended ID ist die Controller ID des Absenders. Somit können gleiche Paketantworten durch unterschiedliche Controller nur innerhalb der Arbitrierungsphase kollidieren, was so auch im CAN-Standard vorgesehen ist. So kann wenigstens ein CAN-Controller sein Frame versenden, während die niedriger priorisierten Frames warten müssen. Das CAN-Telegramm für Antworten hat folgendes Format: 
+Die Antworten werden immer als Extended Data Frame versendet. Die Standard ID ist immer die Gateway-ID 0x000. Die Extended ID ist die Controller ID des Absenders. Somit können gleiche Paketantworten durch unterschiedliche Controller nur innerhalb der Arbitrierungsphase kollidieren, was so auch im CAN-Standard vorgesehen ist. So kann wenigstens ein CAN-Controller sein Frame versenden, während die niedriger priorisierten Frames warten müssen. Das CAN-Telegramm für Antworten hat folgendes Format: 
 
 Datenfeld|Datenbreite|Bedeutung
 ---------|-----------|---------
-ID|11 Bit|Gateway ID, immer -1, 0x7ff 
+ID|11 Bit|Gateway ID, immer 0, 0x000
 Extended ID|16 Bit|Controllernummer 
 data`[0]`|1 Byte|Kommando geodert mit MSG_RESULT 
 data`[1]`|1 Byte|Antwortcode 
