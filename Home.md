@@ -12,6 +12,7 @@
 ## Hardware
   * [Controller/Schaltung](ControllerModul)
   * [Gelöste Haken und Ösen](BongoListe)
+  * [Pinbelegung Gleismodul](PinBelegungGleismodul)
   * [Pinbelegung und Markierung der Lichtsignale](PinBelegungLichtSignale)
   * [LED-Anzeige](LedAnzeige)
   * [Durchgangsprüfungen](DurchgangsPruefung)
