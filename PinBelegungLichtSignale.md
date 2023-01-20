@@ -12,10 +12,10 @@ Kommando|Pin A|Pin B
 --------|-----|-----
 `CFGPL2`|gelb lo, gelb lu|grün ro, grün ru 
     
-    1           ---O O---     2
+    A           ---O O---     B
     
     
-    1       ---O O---         2
+    A       ---O O---         B
     
 
 ## Vorsignal, 3-begriffig
@@ -24,10 +24,10 @@ Kommando|Pin A|Pin B|Pin C|Pin D
 --------|-----|-----|-----|-----
 `CFGPL3`|gelb lo|gelb lu|grün ro|grün ru
     
-    1           ---O O---     3
+    A           ---O O---     C
     
     
-    2 blau #---O O---# gelb   4
+    B blau #---O O---# gelb   D
     
 
 ## Blocksignal, 2-begriffig
@@ -40,34 +40,34 @@ Kommando|Pin A|Pin B
     
     
     
-    1         ---O O---       2
+    A         ---O O---       B
     
 
 ## Einfahrsignal, 3-begriffig
 
-Kommando|Pin A|Pin B|Pin B
+Kommando|Pin A|Pin B|Pin C
 --------|-----|-----|-----
 `CFGML3`|rot|grün|gelb 
     
-                   O---       2
+                   O---       B
     
     
     
-    1         ---O O---       3
+    A         ---O O---       C
     
 
 Bei einem einfachen Einfahrsignal ist die Farbkodierung eindeutig. Wird es mit einem Vorsignal kombiniert, müssen die Anschlüsse farbig markiert werden: 
     
-                   O---# rot  2
+                   O---# rot  B
     
     
     
-    1         ---O O---# grün 3
+    A         ---O O---# grün C
     ===========================
-    1           ---O O---     3
+    A           ---O O---     C
     
     
-    2 blau #---O O---# gelb   4
+    B blau #---O O---# gelb   D
     
 
 ## Ausfahrsignal, 4-begriffig
@@ -76,25 +76,27 @@ Kommando|Pin A|Pin B|Pin C|Pin D|Pin E
 --------|-----|-----|-----|-----|-----
 `CFGML4`|rot li|rot re|beide weißen|grün|gelb 
     
-    4         ---O
-    1         ---O O---# grün 2
-                   o---       3
-    3         ---o
-    5         ---O
+    D         ---O
+    A         ---O O---# grün B
+                   o---       C
+    C         ---o
+    E         ---O
     
 
-Bei einem einfachen Ausfahrsignal ist die Farbkodierung eindeutig. Wird es mit einem Vorsignal kombiniert, müssen die Anschlüsse farbig markiert werden: 
+Bei einem einfachen Ausfahrsignal ist die Farbkodierung eindeutig. Wird es
+mit einem Vorsignal kombiniert, sollten die Anschlüsse farbig markiert
+werden:
     
-    4 rot    #---O
-    1         ---O O---# grün 2
-                   o---       3
-    3         ---o
-    5 grün   #---O
+    D rot    #---O
+    A         ---O O---# grün B
+                   o---       C
+    C         ---o
+    E grün   #---O
     ===========================
-    1           ---O O---     3
+    A           ---O O---     C
     
     
-    2 blau #---O O---# gelb   4
+    B blau #---O O---# gelb   D
     
 
 ## Gleissperrsignal, 2-begriffig
@@ -103,9 +105,8 @@ Kommando|Pin A|Pin B
 --------|-----|-----
 `CFGSL2`|beide roten|beide weißen 
     
-                   2
+                   B
                    |
                    |
-    1         ---O O O---     1
-    2         ---O
-    
+    A         ---O O O---     A
+    B         ---O
