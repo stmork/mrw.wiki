@@ -53,8 +53,8 @@ CFGSL2|0x3a|ja|Pin1 Pin2|Gleissperrsignal an Pins
 CFGML2|0x3b|ja|Pin1 Pin2|Blocksignal an Pins 
 CFGML3|0x3c|ja|Pin1 Pin2 Pin3|3-symboliges Einfahrsignal an Pins 
 CFGML4|0x3d|ja|Pin1 Pin2 Pin3 Pin4 Pin5|Ausfahrsignal an Pins 
-CFGSF2|0x34|ja|Pin1 Pin2|Formgleissperrsignal an Pins 
 CFGLGT|0x3e|ja|Pin1 Schwellwert Profil|Beleuchtung 
+CFGSF2|0x3f|ja|Pin1 Pin2|Formgleissperrsignal an Pins 
 CFGEND|0x42|nein|Rekonfiguration beendet. 
 
 Die Pinbelegung für Lichtsignale lässt sich [hier](PinBelegungLichtSignale) einsehen. 
