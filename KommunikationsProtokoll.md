@@ -43,16 +43,17 @@ CFGCRX|0x30|ja|Pin1|Bahnübergang (blinkende Andreaskreuze) schalten
 CFGSWN|0x31|ja|Pin1 Pin2|Weiche mit Endabschaltung links/Abzweig geschaltet über Pin1, rechts/Kreuz an Pin2 
 CFGSWO|0x32|ja|Pin1 Pin2|Weiche ohne Endabschaltung links/Abzweig geschaltet über Pin1, rechts/Kreuz an Pin2 
 CFGRAI|0x33|ja|Pin1 Pin2|Gleisrelais an Pin1 und [Gleisbesetztmeldung](GleisBesetztMeldung) an Pin2 
-CFGPF2|0x34|ja|Pin1 Pin2|2-flügeliges Formvorsignal an Pins 
-CFGPF3|0x35|ja|Pin1 Pin2 Pin3|3-flügeliges Formvorsignal an Pins 
-CFGMF2|0x36|ja|Pin1 Pin2|2-flügeliges Formhauptsignal an Pins
-CFGMF3|0x37|ja|Pin1 Pin2 Pin3|3-flügeliges Formhauptsignal an Pins 
+CFGPF2|0x34|ja|Pin1 Pin2|einflügeliges Formvorsignal an Pins 
+CFGPF3|0x35|ja|Pin1 Pin2 Pin3|zweiflügeliges Formvorsignal an Pins 
+CFGMF2|0x36|ja|Pin1 Pin2|einflügeliges Formhauptsignal an Pins
+CFGMF3|0x37|ja|Pin1 Pin2 Pin3|zweiflügeliges Formhauptsignal an Pins 
 CFGPL2|0x38|ja|Pin1 Pin2|2-symboliges Vorsignal an Pins 
-CFGPL3|0x39|ja|Pin1 Pin2 Pin3 Pin4|3-symboliges Vorsignal an Pins 
-CFGSL2|0x3a|ja|Pin1 Pin2|2-symboliges Gleissperrsignal an Pins 
+CFGPL3|0x39|ja|Pin1 Pin2 Pin3 Pin4|dreiymboliges Vorsignal an Pins 
+CFGSL2|0x3a|ja|Pin1 Pin2|Gleissperrsignal an Pins 
 CFGML2|0x3b|ja|Pin1 Pin2|Blocksignal an Pins 
 CFGML3|0x3c|ja|Pin1 Pin2 Pin3|3-symboliges Einfahrsignal an Pins 
 CFGML4|0x3d|ja|Pin1 Pin2 Pin3 Pin4 Pin5|Ausfahrsignal an Pins 
+CFGSF2|0x34|ja|Pin1 Pin2|Formgleissperrsignal an Pins 
 CFGLGT|0x3e|ja|Pin1 Schwellwert Profil|Beleuchtung 
 CFGEND|0x42|nein|Rekonfiguration beendet. 
 
