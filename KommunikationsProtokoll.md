@@ -39,6 +39,7 @@ Die Konfiguration erfolgt als Block, d.h., beim Betreten des Konfigurationsmodes
 Kommando|Code|Extended Frame nötig|Parameter|Bedeutung
 --------|----|--------------------|---------|---------
 CFGBGN|0x41|nein|Starte Rekonfiguration 
+CFGCRX|0x30|ja|Pin1|Bahnübergang (blinkende Andreaskreuze) schalten
 CFGSWN|0x31|ja|Pin1 Pin2|Weiche mit Endabschaltung links/Abzweig geschaltet über Pin1, rechts/Kreuz an Pin2 
 CFGSWO|0x32|ja|Pin1 Pin2|Weiche ohne Endabschaltung links/Abzweig geschaltet über Pin1, rechts/Kreuz an Pin2 
 CFGRAI|0x33|ja|Pin1 Pin2|Gleisrelais an Pin1 und [Gleisbesetztmeldung](GleisBesetztMeldung) an Pin2 
@@ -160,6 +161,7 @@ SIGNAL_VR2|6|Vr2
 SIGNAL_SH0|7|Sh0 
 SIGNAL_SH1|8|Sh1 (= Hp0/Sh1 bei Ausfahrsignal) 
 SIGNAL_TST|9|Test (Alle Birnchen/LEDs einschalten zur Funktionsüberprüfung) 
+SIGNAL_CRX|10|Andreaskreuz blinkt
 
 # Sensortypen
 
